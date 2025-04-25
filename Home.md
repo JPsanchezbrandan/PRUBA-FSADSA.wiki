@@ -9,7 +9,7 @@
 
   <h2>📂 Índice de contenidos</h2>
   <ul>
-    <li><a href="https://github.com/ProCoders-ISPC/ProfeSort/issues">🔀 Sistema de ramas</a></li>
+    <li><a href="https://github.com/JPsanchezbrandan/PRUBA-FSADSA/wiki/Sistemas-de-Ramas">🔀 Sistema de ramas</a></li>
     <li><a href="./Guia-de-Instalacion">⚙️ Guía de instalación</a></li>
     <li><a href="./Estructura-del-Proyecto">🧱 Estructura del proyecto</a></li>
     <li><a href="./Contribuciones">📌 Guía para contribuir</a></li>
