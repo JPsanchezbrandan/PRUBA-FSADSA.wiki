@@ -47,7 +47,7 @@
 
   <hr>
 
-  <h2>💡 ¿Qué es esta Wiki?</h2>
+  <h2> ReunionesGrabadas📌?</h2>
   <ul>
     <li>Documentar cómo trabajamos con ramas (<code>main</code>, <code>develop</code>, <code>release</code>, <code>features</code>).</li>
     <li>Guiar a los nuevos integrantes sobre cómo instalar y ejecutar el proyecto.</li>
