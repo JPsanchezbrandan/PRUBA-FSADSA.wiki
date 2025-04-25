@@ -10,7 +10,7 @@
   <ul>
     <li><a href="https://github.com/JPsanchezbrandan/PRUBA-FSADSA/wiki/Sistemas-de-Ramas">🔀 Sistema de ramas</a></li>
     <li><a href="./Estructura-del-Proyecto">🧱 Estructura del proyecto</a></li>
-    <li><a href="./Contribuciones">📌 Guía para contribuir</a></li>
+    <li><a href="./ReunionesGrabadas">📌 Guía para contribuir</a></li>
     <li><a href="./FAQs">❓ Preguntas frecuentes (FAQs)</a></li>
   </ul>
 
