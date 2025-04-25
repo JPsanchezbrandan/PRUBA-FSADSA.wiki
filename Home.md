@@ -1,8 +1,7 @@
 <h1>📘 Wiki - Proyecto Procoders</h1>
 
   <p>
-    Bienvenido a la documentación oficial del proyecto <strong>Procoders</strong>.<br>
-    Este repositorio forma parte de la evidencia de aprendizaje sobre desarrollo de software y control de versiones con Git y GitHub.
+    Bienvenido a la documentación oficial del proyecto ProfeSort del equipo <strong>Procoders</strong>.<br>
   </p>
 
   <hr>
@@ -10,7 +9,6 @@
   <h2>📂 Índice de contenidos</h2>
   <ul>
     <li><a href="https://github.com/JPsanchezbrandan/PRUBA-FSADSA/wiki/Sistemas-de-Ramas">🔀 Sistema de ramas</a></li>
-    <li><a href="./Guia-de-Instalacion">⚙️ Guía de instalación</a></li>
     <li><a href="./Estructura-del-Proyecto">🧱 Estructura del proyecto</a></li>
     <li><a href="./Contribuciones">📌 Guía para contribuir</a></li>
     <li><a href="./FAQs">❓ Preguntas frecuentes (FAQs)</a></li>
@@ -18,11 +16,26 @@
 
   <hr>
 
-  <h2>👥 Equipo</h2>
-  <p>
-    Este proyecto está siendo desarrollado por el equipo de estudiantes del curso de <em>[nombre de la materia o cátedra]</em>,
-    como parte de una actividad práctica con Git, GitHub y buenas prácticas de desarrollo colaborativo.
-  </p>
+
+<div align="center">
+
+  <h2>👥 Equipo de Desarrollo</h2>
+
+  <table>
+    <tr>
+      <td><a href="https://github.com/Malvadapapa" target="_blank">Cristian Vargas</a></td>
+      <td><a href="https://github.com/danicba03" target="_blank">Daniel Paez</a></td>
+      <td><a href="https://github.com/juangioda" target="_blank">Juan Gioda</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/JPsanchezbrandan" target="_blank">Juan Pablo Sánchez</a></td>
+      <td><a href="https://github.com/KaryQuinteros" target="_blank">Karina Quinteros</a></td>
+      <td><a href="https://github.com/lauzarg" target="_blank">Laura Zarate</a></td>
+    </tr>
+  </table>
+
+</div>
+
 
   <hr>
 
