@@ -4,7 +4,7 @@
   Bienvenido a la documentación oficial del proyecto ProfeSort del equipo <strong>Procoders</strong>.<br>
 </p>
 
-<p><strong>Aclaración:</strong> Las secciones listadas en esta wiki estarán accesibles desde el panel derecho, permitiendo una navegación rápida entre los diferentes apartados del proyecto.</p>
+
 
 <hr>
 
@@ -15,6 +15,7 @@
   <li><a href="#reuniones">Novedades del equipo y reuniones</a></li>
   <li><a href="#convenciones">Convenciones de nomenclatura y escritura del proyecto</a></li>
 </ul>
+<p><strong>Aclaración:</strong> Las secciones listadas en esta wiki estarán accesibles desde el <u>panel derecho</u>, permitiendo una navegación rápida entre los diferentes apartados del proyecto.</p>
 
 <hr>
 
@@ -85,6 +86,33 @@
 <hr>
 
 <h2 id="convenciones">Convenciones de nomenclatura y escritura del proyecto</h2>
-<p>
-  Esta sección detallará las normas que se adoptarán para nombrar archivos, variables, ramas y redactar mensajes de commits, promoviendo la coherencia y legibilidad en todo el proyecto.
+
+<h3>HTML Semántico</h3>
+
+
+  <p>
+  Para este proyecto se utilizará <strong>HTML Semántico</strong> con el objetivo de organizar el contenido de manera más clara, accesible y eficiente. 
+  Se dará prioridad al uso adecuado de etiquetas como <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code> y <code>&lt;footer&gt;</code>, evitando el uso excesivo de elementos genéricos como <code>&lt;div&gt;</code>, salvo en situaciones en que sea indispensable.
 </p>
+
+<h3>Convención de Nombres en CSS con BEM</h3>
+  <p>
+  En cuanto a la escritura de estilos CSS, el equipo ha decidido implementar la metodología <strong>BEM (Block Element Modifier)</strong>. 
+  Esta convención de nomenclatura permitirá mantener el código ordenado, predecible y fácil de escalar a medida que el proyecto crezca. 
+  Las clases seguirán el formato <code>bloque__elemento--modificador</code>, promoviendo una estructura clara en el HTML y facilitando la comprensión entre todos los desarrolladores del equipo.</p>
+
+<h3>Convenciones de Nombres en JavaScript</h3>
+
+<h4>- CamelCase para Variables</h4>
+<p>Las variables deben nombrarse utilizando la convención <strong>camelCase</strong>. En esta convención, la primera palabra comienza con minúscula, y las siguientes palabras empiezan con mayúscula.</p>
+<p>El uso de <strong>camelCase</strong> permite que el nombre de la variable sea legible y fácilmente comprensible, a la vez que mantiene una estructura consistente en todo el proyecto.</p>
+
+<h4>- PascalCase para Clases</h4>
+<p>Las clases deben nombrarse utilizando la convención <strong>PascalCase</strong>, en la cual todas las palabras comienzan con mayúscula, incluyendo la primera.</p>
+<p>Usar <strong>PascalCase</strong> para las clases hace que se distingan claramente de las variables y funciones, mejorando la organización del código y su legibilidad.</p>
+
+<h4>- UPPER_CASE para Constantes</h4>
+<p>Las constantes deben escribirse en <strong>UPPER_CASE</strong> (mayúsculas), utilizando guiones bajos para separar las palabras. Esto hace que las constantes sean fácilmente identificables en el código.</p>
+<p>La convención <strong>UPPER_CASE</strong> permite que las constantes se destaquen del resto del código, lo que es útil cuando se desea enfatizar que un valor no debe modificarse.</p>
+
+
