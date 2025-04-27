@@ -1,4 +1,4 @@
-<h1>📘 Wiki - Proyecto Procoders</h1>
+<h1>Wiki - Proyecto Procoders</h1>
 
 <p>
   Bienvenido a la documentación oficial del proyecto ProfeSort del equipo <strong>Procoders</strong>.<br>
@@ -8,17 +8,17 @@
 
 <h2>📂 Índice de contenidos</h2>
 <ul>
-  <li><a href="#sistema-de-ramas">🌿 Sistema de ramas</a></li>
-  <li><a href="#requerimientos">📋 Requerimientos (IEEE 830) + Backlog</a></li>
-  <li><a href="#reuniones">🗓️ Novedades del equipo y reuniones</a></li>
-  <li><a href="#convenciones">🧠 Convenciones de nomenclatura y escritura del proyecto</a></li>
+  <li><a href="#sistema-de-ramas">Sistema de ramas</a></li>
+  <li><a href="#requerimientos">Requerimientos (IEEE 830) + Backlog</a></li>
+  <li><a href="#reuniones">Novedades del equipo y reuniones</a></li>
+  <li><a href="#convenciones">Convenciones de nomenclatura y escritura del proyecto</a></li>
 </ul>
 
 <hr>
 
 <div align="center">
 
-  <h2>👥 Equipo de Desarrollo</h2>
+  <h2>Equipo de Desarrollo</h2>
 
   <table>
     <tr>
@@ -61,28 +61,28 @@
 
 <hr>
 
-<h2 id="sistema-de-ramas">🌿 Sistema de ramas</h2>
+<h2 id="sistema-de-ramas">Sistema de ramas</h2>
 <p>
   Esta sección presentará una guía breve sobre cómo se organizarán las ramas del repositorio. Esta convención buscará mantener un flujo de trabajo ordenado y facilitar la integración del código.
 </p>
 
 <hr>
 
-<h2 id="requerimientos">📋 Requerimientos (IEEE 830) + Backlog</h2>
+<h2 id="requerimientos">Requerimientos (IEEE 830) + Backlog</h2>
 <p>
   En esta sección se incluirá la documentación de requerimientos del sistema basada en el estándar IEEE 830, junto con el backlog de funcionalidades que guiará el desarrollo del proyecto.
 </p>
 
 <hr>
 
-<h2 id="reuniones">🗓️ Novedades del equipo y reuniones</h2>
+<h2 id="reuniones">Novedades del equipo y reuniones</h2>
 <p>
   Aquí se documentarán los encuentros del equipo, los acuerdos alcanzados, decisiones importantes y novedades generales que impacten en el desarrollo.
 </p>
 
 <hr>
 
-<h2 id="convenciones">🧠 Convenciones de nomenclatura y escritura del proyecto</h2>
+<h2 id="convenciones">Convenciones de nomenclatura y escritura del proyecto</h2>
 <p>
   Esta sección detallará las normas que se adoptarán para nombrar archivos, variables, ramas y redactar mensajes de commits, promoviendo la coherencia y legibilidad en todo el proyecto.
 </p>
