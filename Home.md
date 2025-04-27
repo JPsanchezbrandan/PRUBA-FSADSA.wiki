@@ -4,6 +4,8 @@
   Bienvenido a la documentación oficial del proyecto ProfeSort del equipo <strong>Procoders</strong>.<br>
 </p>
 
+<p><strong>Aclaración:</strong> Las secciones listadas en esta wiki estarán accesibles desde el panel derecho, permitiendo una navegación rápida entre los diferentes apartados del proyecto.</p>
+
 <hr>
 
 <h2>📂 Índice de contenidos</h2>
