@@ -11,27 +11,25 @@
   <h2>📂 Índice de contenidos</h2>
   <ul style="list-style: none; padding-left: 0;">
     <li>
-      <a href="#sistema-de-ramas">Sistema de ramas</a><br>
-      <small>Para ver cómo organizamos las ramas de nuestro proyecto.</small>
+      <a href="https://github.com/ProCoders-ISPC/ProfeSort/wiki/Novedades-del-equipo-y-reuniones">Novedades del equipo y reuniones</a><br>
+      <small>Aquí se puede observar los resúmenes de nuestras reuniones y decisiones importantes.</small>
     </li>
     <li>
-      <a href="#requerimientos">Requerimientos (IEEE 830) + Backlog</a><br>
-      <small>Encontrá la documentación y el listado de funcionalidades que vamos a desarrollar.</small>
+      <a href="https://github.com/ProCoders-ISPC/ProfeSort/wiki/Especificación-de-Requerimientos">Especificación de Requerimientos</a><br>
+      <small>Aquí se encuentra la documentación y el listado de funcionalidades que vamos a desarrollar.</small>
     </li>
     <li>
-      <a href="#reuniones">Novedades del equipo y reuniones</a><br>
-      <small>Accedé a los resúmenes de nuestras reuniones y decisiones importantes.</small>
+      <a href="https://github.com/ProCoders-ISPC/ProfeSort/wiki/Sistema-de-ramas">Sistema de ramas</a><br>
+      <small>Aquí se puede ver como organizamos las ramas de nuestro proyecto.</small>
     </li>
     <li>
       <a href="#convenciones">Convenciones de nomenclatura y escritura del proyecto</a><br>
-      <small>Revisá nuestras reglas para escribir código claro y consistente en HTML, CSS y Angular.</small>
+      <small>Aquí se encuentran las reglas de nomenclatura y estilo que utilizaremos para HTML, CSS, Angular y Python/Django.</small>
     </li>
   </ul>
 </div>
 
-
-
-
+<hr>
 
 <div align="center">
 
@@ -137,72 +135,5 @@ Las principales reglas que aplicaremos serán:
   <li>Organizar archivos en carpetas según su funcionalidad.</li>
   <li>Propiedades privadas: se puede usar prefijo <code>_</code> (opcional).</li>
 </ul>
-
-<h1>Sistema de Ramas - GitFlow</h1>
-
-<h2>Objetivo del Sistema de Ramas</h2>
-
-<p>El propósito de este sistema es ordenar el desarrollo colaborativo entre los miembros del equipo, asegurando la estabilidad del código, el seguimiento del avance individual y la correcta integración final del sistema.</p>
-
----
-
-<h2>Estructura de Ramas Principal</h2>
-
-<ul>
-  <li><strong>main</strong>: rama de <strong>producción</strong>, contiene solo versiones completamente estables y listas para entrega.</li>
-  <li><strong>release</strong>: rama <strong>transitoria</strong> usada para pruebas finales antes de pasar a <code>main</code>.</li>
-  <li><strong>develop</strong>: rama de <strong>desarrollo general</strong>, contiene la integración más actual del proyecto. Es la base para las subramas de cada desarrollador.</li>
-</ul>
-
----
-
-<h2>Subramas por Desarrollador</h2>
-
-<p>Cada integrante del equipo desarrollará sus tareas en una subrama que nace desde <code>develop</code>. Esto nos permite trabajar de manera aislada, ordenada y con mayor claridad de responsabilidades.</p>
-
-<h4>Nombres de las subramas:</h4>
-
-<pre><code>develop/juanpablosanchez
-develop/juangioda
-develop/cristianvargas
-develop/laurazarate
-develop/karinaquinteros
-develop/danielpaez
-</code></pre>
-
-<p><strong>Regla:</strong> cada desarrollador <em>solo realiza commits en su subrama</em>.</p>
-
----
-
-<h2>Flujo de Trabajo Propuesto</h2>
-
-<ol>
-  <li>Crear subrama personal desde <code>develop</code>:
-    <pre><code>git checkout develop
-git pull origin develop
-git checkout -b develop/juanpablo
-</code></pre>
-  </li>
-
-  <li>Trabajar y hacer commits en la subrama personal.</li>
-
-  <li>Una vez que una tarea está lista:
-    <ul>
-      <li>Hacer merge a <code>develop</code> mediante Pull Request (PR).</li>
-      <li>Otro integrante revisa el PR.</li>
-      <li>Si todo está correcto, se aprueba y se fusiona a <code>develop</code>.</li>
-    </ul>
-  </li>
-
-  <li>Cuando se cumple un conjunto de tareas y el proyecto está estable:
-    <ul>
-      <li>Se crea una rama <code>release</code> desde <code>develop</code>.</li>
-      <li>Se hacen pruebas finales.</li>
-      <li>Si está todo OK, se fusiona a <code>main</code>.</li>
-    </ul>
-  </li>
-</ol>
-<p><strong>Advertencia:</strong> antes de comenzar a trabajar, asegurarse de estar en la subrama correspondiente ejecutando <code>git branch</code> o <code>git status</code>. Evitar accidentalmente hacer commits en ramas equivocadas.</p>
-
 
 
